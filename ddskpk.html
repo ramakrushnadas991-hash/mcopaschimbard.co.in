@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minority Community of Odisha | Paschimbard</title>
+  <meta name="description" content="Official website of Minority Community of Odisha, Paschimbard, Estd 2022">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at top, #fefce8, #ecfeff);
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(135deg, #7c2d12, #14532d, #1e3a8a);
+      color: #ffffff;
+      text-align: center;
+      padding: 30px 12px;
+    }
+    header svg {
+      max-width: 170px;
+      display: block;
+      margin: 0 auto 14px;
+    }
+    header h1 {
+      margin: 6px 0 4px;
+      font-size: 30px;
+      letter-spacing: 1.5px;
+    }
+    header p {
+      margin: 0;
+      font-size: 14px;
+      letter-spacing: 2px;
+      opacity: 0.9;
+    }
+    nav {
+      background: linear-gradient(90deg, #1e3a8a, #14532d);
+      padding: 13px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    nav a {
+      color: #fefce8;
+      margin: 0 16px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      position: relative;
+    }
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #facc15;
+      transition: width 0.3s ease;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    section {
+      padding: 34px 26px;
+      max-width: 1000px;
+      margin: 28px auto 0;
+      background: linear-gradient(180deg, #ffffff, #f8fafc);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      border-top: 6px solid #f59e0b;
+      transition: transform 0.3s ease;
+    }
+    section:hover { transform: translateY(-3px); }
+    section h2 {
+      color: #14532d;
+      margin-bottom: 16px;
+      position: relative;
+    }
+    section h2::before {
+      content: "✦";
+      color: #f59e0b;
+      margin-right: 8px;
+    }
+    footer {
+      background: linear-gradient(135deg, #1e3a8a, #7c2d12);
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 45px;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+    }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Inline SVG Logo -->
+    <svg width="170" height="170" viewBox="0 0 200 200" aria-label="Logo" role="img">
+      <circle cx="100" cy="100" r="96" fill="url(#grad1)" stroke="#facc15" stroke-width="6" />
+      <circle cx="100" cy="100" r="78" fill="#ffffff" />
+      <path d="M70 85 L95 75 L125 85 L135 105 L115 120 L85 118 L70 100 Z" fill="url(#grad2)" />
+      <circle cx="100" cy="100" r="16" fill="none" stroke="#1e3a8a" stroke-width="2" />
+      <g stroke="#1e3a8a" stroke-width="1">
+        <line x1="100" y1="84" x2="100" y2="116" />
+        <line x1="84" y1="100" x2="116" y2="100" />
+        <line x1="90" y1="90" x2="110" y2="110" />
+        <line x1="110" y1="90" x2="90" y2="110" />
+      </g>
+      <rect x="78" y="130" width="44" height="18" rx="3" fill="#14532d" />
+      <line x1="100" y1="130" x2="100" y2="148" stroke="#ffffff" stroke-width="2" />
+      <text x="100" y="48" text-anchor="middle" font-size="12" font-weight="600" fill="#4f2c1d">MINORITY COMMUNITY</text>
+      <text x="100" y="62" text-anchor="middle" font-size="11" fill="#4f2c1d">OF ODISHA</text>
+      <text x="100" y="168" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">PASCHIMBARD • ESTD 2022</text>
+      <defs>
+        <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#7c2d12" />
+          <stop offset="50%" stop-color="#14532d" />
+          <stop offset="100%" stop-color="#1e3a8a" />
+        </linearGradient>
+        <linearGradient id="grad2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f97316" />
+          <stop offset="100%" stop-color="#22c55e" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <h1>Minority Community of Odisha</h1>
+    <p>Paschimbard • Estd 2022</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#vision">Vision</a>
+    <a href="#activities">Activities</a>
+    <a href="#committee">Committee</a>
+    <a href="#contact">Contact</a>
+  </nav>
+<!-- Donate Button Section -->
+<section id="donate">
+  <h2>Support Us</h2>
+  <p>If you want to help our community, please donate. Your contribution matters!</p>
+  <button id="donateBtn" style="padding:12px 24px;font-size:16px;font-weight:600;background:#f59e0b;color:#fff;border:none;border-radius:6px;cursor:pointer;">
+    Donate Now 💛
+  </button>
+</section>
+
+<!-- Donate Modal -->
+<div id="donateModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:9999;justify-content:center;align-items:center;">
+  <div style="background:#fff;padding:26px;border-radius:12px;max-width:400px;width:90%;text-align:center;position:relative;">
+    <h3 style="margin-bottom:16px;color:#14532d;">Donate to Minority Community of Odisha</h3>
+    <p>Select your payment method:</p>
+    <div style="margin-top:20px; display:flex; flex-direction:column; gap:12px;">
+      <button id="upiBtn" style="padding:10px 0;border:none;border-radius:6px;background:#22c55e;color:#fff;font-weight:600;cursor:pointer;">Pay via UPI</button>
+      <button onclick="showPaymentDetails('Net Banking')" style="padding:10px 0;border:none;border-radius:6px;background:#3b82f6;color:#fff;font-weight:600;cursor:pointer;">Net Banking</button>
+      <button onclick="showPaymentDetails('Debit/Credit Card')" style="padding:10px 0;border:none;border-radius:6px;background:#f97316;color:#fff;font-weight:600;cursor:pointer;">Debit/Credit Card</button>
+    </div>
+    <span id="closeModal" style="position:absolute;top:8px;right:12px;cursor:pointer;font-size:20px;font-weight:600;">&times;</span>
+  </div>
+</div>
+
+<!-- UPI Apps Modal -->
+<div id="upiModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:9999;justify-content:center;align-items:center;">
+  <div style="background:#fff;padding:26px;border-radius:12px;max-width:400px;width:90%;text-align:center;position:relative;">
+    <h3 style="margin-bottom:16px;color:#14532d;">Choose UPI App</h3>
+    <p>Select your preferred UPI app to donate:</p>
+    <div style="margin-top:20px; display:flex; flex-direction:column; gap:12px;">
+      <button onclick="showPaymentDetails('Razorpay')" style="padding:10px 0;border:none;border-radius:6px;background:#3b82f6;color:#fff;font-weight:600;cursor:pointer;">Razorpay</button>
+      <button onclick="showPaymentDetails('Paytm')" style="padding:10px 0;border:none;border-radius:6px;background:#f59e0b;color:#fff;font-weight:600;cursor:pointer;">Paytm</button>
+      <button onclick="showPaymentDetails('PhonePe')" style="padding:10px 0;border:none;border-radius:6px;background:#0f766e;color:#fff;font-weight:600;cursor:pointer;">PhonePe</button>
+      <button onclick="showPaymentDetails('GPay')" style="padding:10px 0;border:none;border-radius:6px;background:#4285F4;color:#fff;font-weight:600;cursor:pointer;">GPay</button>
+      <button onclick="showPaymentDetails('Navi')" style="padding:10px 0;border:none;border-radius:6px;background:#e11d48;color:#fff;font-weight:600;cursor:pointer;">Navi</button>
+    </div>
+    <span id="closeUpiModal" style="position:absolute;top:8px;right:12px;cursor:pointer;font-size:20px;font-weight:600;">&times;</span>
+  </div>
+</div>
+
+<!-- Payment Info Modal -->
+<div id="paymentInfoModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:9999;justify-content:center;align-items:center;">
+  <div style="background:#fff;padding:26px;border-radius:12px;max-width:400px;width:90%;text-align:center;position:relative;">
+    <h3 style="margin-bottom:16px;color:#14532d;">Payment Details</h3>
+    <p id="paymentInfoText" style="margin-bottom:16px;font-weight:600;"></p>
+    <p style="font-size:14px;color:#555;">If you are unable to pay, please contact us and we will provide you with a QR code or account details.</p>
+    <span id="closePaymentInfoModal" style="position:absolute;top:8px;right:12px;cursor:pointer;font-size:20px;font-weight:600;">&times;</span>
+  </div>
+</div>
+
+<script>
+  const donateBtn = document.getElementById('donateBtn');
+  const donateModal = document.getElementById('donateModal');
+  const closeModal = document.getElementById('closeModal');
+
+  const upiBtn = document.getElementById('upiBtn');
+  const upiModal = document.getElementById('upiModal');
+  const closeUpiModal = document.getElementById('closeUpiModal');
+
+  const paymentInfoModal = document.getElementById('paymentInfoModal');
+  const paymentInfoText = document.getElementById('paymentInfoText');
+  const closePaymentInfoModal = document.getElementById('closePaymentInfoModal');
+
+  // Open Donate Modal
+  donateBtn.onclick = () => donateModal.style.display = 'flex';
+  closeModal.onclick = () => donateModal.style.display = 'none';
+  window.onclick = (e) => { if(e.target == donateModal) donateModal.style.display = 'none'; }
+
+  // Open UPI Modal
+  upiBtn.onclick = () => upiModal.style.display = 'flex';
+  closeUpiModal.onclick = () => upiModal.style.display = 'none';
+  window.onclick = (e) => { if(e.target == upiModal) upiModal.style.display = 'none'; }
+
+  // Show Payment Info
+  function showPaymentDetails(app) {
+    paymentInfoText.innerHTML = `Pay ₹ via ${app}<br>UPI Number: <strong>8455938528</strong><br>Account Holder: <strong>SK Jinna</strong>`;
+    paymentInfoModal.style.display = 'flex';
+    // Close other modals
+    donateModal.style.display = 'none';
+    upiModal.style.display = 'none';
+  }
+
+  closePaymentInfoModal.onclick = () => paymentInfoModal.style.display = 'none';
+  window.onclick = (e) => { if(e.target == paymentInfoModal) paymentInfoModal.style.display = 'none'; }
+</script>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      The <strong>Minority Community of Odisha, Paschimbard</strong> was established in 2022 with the aim of social development, education support, cultural harmony, and welfare of minority communities.
+    </p>
+  </section>
+
+  <section id="vision">
+    <h2>Our Vision & Mission</h2>
+    <ul>
+      <li>Inclusive and empowered minority community</li>
+      <li>Promote education and awareness</li>
+      <li>Support social welfare activities</li>
+      <li>Encourage unity and harmony</li>
+    </ul>
+  </section>
+
+  <section id="activities">
+    <h2>Key Activities</h2>
+    <ul>
+      <li>Educational awareness programs</li>
+      <li>Scholarship guidance</li>
+      <li>Social welfare camps</li>
+      <li>Cultural and community events</li>
+    </ul>
+  </section>
+
+  <section id="committee">
+    <h2>Committee Members</h2>
+    <p>
+      President: SK Talep <br>
+      Vice President: SK Gulam Mustak <br>
+      Secretary: Maulana Jinna <br>
+      Treasurer: Mustafa Alli Saha <br>
+      Members: 132
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+      Address: Paschimbard, Odisha, India <br>
+      Phone: +91-8455938528 / +91-8249795402 / +91-9867186406 / +91-8144958955 <br>
+      Email: shayansh469@gmail.com
+    </p>
+  </section>
+
+  <footer>
+    © 2022–2026 Minority Community of Odisha, Paschimbard. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
+
